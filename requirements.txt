@@ -7,3 +7,4 @@ opencv-python
 huggingface_hub
 Pillow
 PyYAML
+imageio-ffmpeg>=0.5.1
