@@ -17,6 +17,7 @@ models/*.pt
 predictions/
 runs/
 .cache/
+.gradio/
 
 # Test scratch files
 test_crop.jpg
